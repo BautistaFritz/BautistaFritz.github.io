@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bautista Fritz | Community Manager en La Rioja, Argentina</title>
+    <meta name="description" content="Bautista Fritz, Community Manager y Editor Multimedial en La Rioja, Argentina. Estrategia digital, contenido visual, reels y gestión de redes." />
+    <meta name="author" content="Bautista Fritz" />
+    <meta name="theme-color" content="#FF7A1A" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Bautista Fritz" />
+    <meta property="og:title" content="Bautista Fritz | Community Manager en La Rioja, Argentina" />
+    <meta property="og:description" content="Bautista Fritz, Community Manager y Editor Multimedial en La Rioja, Argentina. Estrategia digital, contenido visual, reels y gestión de redes." />
+    <meta property="og:image" content="hero.jpg" />
+    <meta property="og:image:alt" content="Bautista Fritz, Community Manager y Editor Multimedial" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bautista Fritz | Community Manager en La Rioja, Argentina" />
+    <meta name="twitter:description" content="Estrategia digital, contenido visual, reels y gestión de redes." />
+    <meta name="twitter:image" content="hero.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bautista Fritz",
+        "jobTitle": "Community Manager",
+        "description": "Community Manager y Editor Multimedial",
+        "email": "mailto:bautyfritz11@gmail.com",
+        "telephone": "+5493804652229",
+        "image": "hero.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "La Rioja", "addressRegion": "La Rioja", "addressCountry": "AR" },
+        "sameAs": ["https://www.instagram.com/bautistafritz.cm/", "https://www.linkedin.com/in/bauty-fritz-37150b258/"]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      :root {
+        --x-accent: #ff7a1a;
+        --x-accent-text: light-dark(#953f00, #ff9a4d);
+        --x-accent-wash: light-dark(#ff7a1a1f, #ff7a1a2e);
+        --x-ease: var(--ease-out);
+      }
+      /* Section titles: bold, with an accent bar */
+      .x-title { font: var(--weight-bold) var(--size-display)/1.1 var(--sans) !important; letter-spacing: -0.02em; display: flex; align-items: center; gap: 14px; }
+      .x-title::before { content: ""; flex: none; width: 6px; align-self: stretch; min-height: 1em; border-radius: var(--r-pill); background: var(--x-accent); }
+      .x-kicker { color: var(--x-accent-text) !important; text-transform: uppercase; letter-spacing: 0.08em; font-weight: var(--weight-bold) !important; }
+
+      /* Hero motion */
+      .x-hero { min-height: clamp(520px, 82vh, 760px) !important; }
+      .x-hero .hero__img { transform: scale(1.12); transform-origin: 50% 40%; will-change: transform; animation: x-zoom 2.4s var(--x-ease) both; }
+      @keyframes x-zoom { from { transform: scale(1.25); opacity: 0.4; } to { transform: scale(1.12); opacity: 1; } }
+      .x-hero .hero__copy > * { animation: x-rise 0.9s var(--x-ease) both; }
+      .x-hero .hero__copy > :nth-child(2) { animation-delay: 0.12s; }
+      .x-hero .hero__copy > :nth-child(3) { animation-delay: 0.24s; }
+      .x-hero .hero__copy > :nth-child(4) { animation-delay: 0.36s; }
+      .x-hero .hero__copy > :nth-child(5) { animation-delay: 0.48s; }
+      .x-hero .hero__copy > :nth-child(6) { animation-delay: 0.6s; }
+      @keyframes x-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+      .x-hero h1 { font-weight: var(--weight-bold) !important; font-size: clamp(42px, 8vw, 84px) !important; line-height: 1 !important; letter-spacing: -0.03em; }
+      .x-rotate { font: var(--weight-bold) var(--size-lede)/1.3 var(--sans); color: var(--x-accent); min-height: 1.3em; }
+      .x-rotate .x-caret { display: inline-block; width: 2px; height: 1em; margin-left: 3px; background: currentColor; vertical-align: -0.12em; animation: x-blink 1s steps(1) infinite; }
+      @keyframes x-blink { 50% { opacity: 0; } }
+      .x-cta { display: flex; flex-wrap: wrap; gap: 10px; }
+      .x-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: var(--r-pill); font: var(--type-body-strong); text-decoration: none; transition: transform var(--dur-quick) ease, box-shadow var(--dur-quick) ease, background var(--dur-quick) ease; }
+      .x-btn--main { background: var(--x-accent); color: #1d1d1f; box-shadow: 0 8px 24px #ff7a1a55; }
+      .x-btn--ghost { background: var(--hero-glass); color: var(--hero-text); border: 1px solid var(--hero-glass-stroke); -webkit-backdrop-filter: var(--hark-blur); backdrop-filter: var(--hark-blur); }
+      .x-btn--line { background: transparent; color: var(--text-primary); border: 1px solid var(--stroke-primary); }
+      .x-btn:hover { transform: translateY(-2px); }
+      .x-btn--main:hover { box-shadow: 0 12px 32px #ff7a1a77; }
+      .x-btn svg { width: 18px; height: 18px; flex: none; }
+      .x-scroll { position: absolute; left: 50%; bottom: 14px; width: 22px; height: 34px; margin-left: -11px; border: 1.5px solid var(--hero-text-muted); border-radius: var(--r-pill); }
+      .x-scroll::after { content: ""; position: absolute; left: 50%; top: 6px; width: 4px; height: 7px; margin-left: -2px; border-radius: 2px; background: var(--hero-text); animation: x-wheel 1.8s var(--x-ease) infinite; }
+      @keyframes x-wheel { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(12px); } }
+      @media (max-width: 899px) { .x-scroll { display: none; } .x-hero { min-height: 0 !important; } .x-hero .hero__copy { padding-top: 240px !important; } }
+
+      /* Scroll reveal (only when JS runs and motion is allowed) */
+      .x-js .x-reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.8s var(--x-ease), transform 0.8s var(--x-ease); }
+      .x-js .x-reveal.is-in { opacity: 1; transform: none; }
+
+      /* Stats accent */
+      .x-stats .stat__fig { font-weight: var(--weight-bold); font-size: clamp(32px, 5vw, 48px); color: var(--x-accent-text); }
+
+      /* About */
+      .x-about { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(20px, 4vw, 48px); align-items: center; }
+      .x-portrait { position: relative; margin: 0; border-radius: var(--r-xl); overflow: hidden; aspect-ratio: 3 / 4; background: var(--fill-tertiary); box-shadow: var(--hark-shadow); }
+      .x-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+      .x-portrait::after { content: ""; position: absolute; inset: auto -20% -30% auto; width: 60%; aspect-ratio: 1; border-radius: 50%; background: var(--x-accent); opacity: 0.35; filter: blur(60px); }
+      .x-about .prose p:first-child { font: var(--type-lede); }
+      .x-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; padding: 0; list-style: none; }
+      .x-facts li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: var(--r-pill); background: var(--fill-tertiary); color: var(--text-primary); border: 1px solid var(--stroke-secondary); font: var(--type-label); }
+      .x-facts li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--x-accent); }
+      @media (max-width: 760px) { .x-about { grid-template-columns: 1fr; } .x-portrait { max-width: 420px; } }
+
+      /* Interactive experience timeline */
+      .x-exp { position: relative; list-style: none; margin: 0; padding: 0 0 0 28px; }
+      .x-exp::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; border-radius: 2px; background: var(--stroke-primary); }
+      .x-exp::after { content: ""; position: absolute; left: 7px; top: 8px; width: 2px; height: calc(var(--p, 0) * (100% - 16px)); border-radius: 2px; background: var(--x-accent); }
+      .x-exp > li { position: relative; margin-bottom: 12px; }
+      .x-exp > li::before { content: ""; position: absolute; left: -27px; top: 22px; width: 14px; height: 14px; border-radius: 50%; background: var(--fill-primary-on); box-shadow: inset 0 0 0 2px var(--text-tertiary); transition: box-shadow var(--dur-quick) ease, background var(--dur-quick) ease; z-index: 1; }
+      .x-exp > li.is-open::before { background: var(--x-accent); box-shadow: 0 0 0 5px var(--x-accent-wash); }
+      .x-exp__btn { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 16px 20px; border: 1px solid var(--stroke-secondary); border-radius: var(--r-m); background: var(--fill-tertiary); color: var(--text-primary); text-align: left; cursor: pointer; font: inherit; transition: transform var(--dur-quick) ease, border-color var(--dur-quick) ease, box-shadow var(--dur-quick) ease; }
+      .x-exp__btn:hover { transform: translateX(4px); border-color: var(--x-accent); }
+      .x-exp li.is-open .x-exp__btn { border-color: var(--x-accent); border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+      .x-exp__role { font: var(--weight-bold) var(--size-heading)/1.25 var(--sans); }
+      .x-exp__org { grid-column: 1; font: var(--type-small); color: var(--text-secondary); }
+      .x-exp__when { grid-row: 1 / span 2; grid-column: 2; padding: 6px 12px; border-radius: var(--r-pill); background: var(--fill-primary-on); font: var(--type-tag); white-space: nowrap; }
+      .x-exp li.is-open .x-exp__when { background: var(--x-accent); color: #1d1d1f; }
+      .x-exp__panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.45s var(--x-ease); }
+      .x-exp li.is-open .x-exp__panel { grid-template-rows: 1fr; }
+      .x-exp__panel > div { overflow: hidden; }
+      .x-exp__panel ul { margin: 0; padding: 16px 20px 18px 38px; border: 1px solid var(--x-accent); border-top: 0; border-radius: 0 0 var(--r-m) var(--r-m); }
+      .x-exp__panel li { margin-bottom: 6px; }
+      .x-exp__panel li::marker { color: var(--x-accent); }
+      @media (max-width: 599px) { .x-exp__btn { grid-template-columns: 1fr; } .x-exp__when { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 6px; } }
+
+      /* Project and media cards */
+      .x-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+      .x-grid--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+      .x-card { display: flex; flex-direction: column; border-radius: var(--r-l); background: var(--fill-tertiary); overflow: hidden; border: 1px solid var(--stroke-secondary); transition: transform 0.35s var(--x-ease), box-shadow 0.35s var(--x-ease), border-color 0.35s ease; transform-style: preserve-3d; }
+      .x-card:hover { transform: translateY(-6px); box-shadow: 0 18px 48px #1d1d1f2e; border-color: var(--x-accent); }
+      .x-card__media { position: relative; margin: 0; background: light-dark(#f0f0f2, #161618); }
+      .x-card__media img { display: block; width: 100%; height: auto; object-fit: contain; }
+      .x-card__body { display: grid; gap: 8px; padding: 18px 20px 20px; flex: 1; align-content: start; }
+      .x-card__tag { font: var(--type-tag); color: var(--x-accent-text); text-transform: uppercase; letter-spacing: 0.06em; }
+      .x-card h3 { font: var(--weight-bold) var(--size-heading)/1.25 var(--sans); }
+      .x-card p { color: var(--text-secondary); }
+      .x-card p strong { color: var(--text-primary); font-weight: var(--weight-medium); }
+      .x-card__foot { margin-top: auto; padding-top: 6px; }
+      .x-insta { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); font: var(--type-label); color: var(--x-accent-text); text-decoration: none; }
+      .x-insta:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+      /* Video */
+      .x-video { position: relative; aspect-ratio: 9 / 16; background: #000; }
+      .x-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
+      .x-mute { position: absolute; right: 12px; bottom: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding: 0 14px; border: 1px solid var(--hero-glass-stroke); border-radius: var(--r-pill); background: var(--hero-glass); color: var(--hero-text); font: var(--type-tag); cursor: pointer; -webkit-backdrop-filter: var(--hark-blur); backdrop-filter: var(--hark-blur); transition: background var(--dur-quick) ease; }
+      .x-mute svg { width: 16px; height: 16px; }
+      .x-mute[aria-pressed="true"] { background: var(--x-accent); color: #1d1d1f; border-color: transparent; }
+      .x-mute .x-on { display: none; }
+      .x-mute[aria-pressed="true"] .x-on { display: inline; }
+      .x-mute[aria-pressed="true"] .x-off { display: none; }
+
+      /* Carousel */
+      .x-carousel { position: relative; aspect-ratio: 4 / 5; background: light-dark(#f0f0f2, #161618); }
+      .x-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; scroll-behavior: smooth; }
+      .x-track::-webkit-scrollbar { display: none; }
+      .x-track img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; display: block; }
+      .x-arrow { position: absolute; top: 50%; z-index: 2; width: var(--tap); height: var(--tap); margin-top: -22px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--mat-agent); color: var(--text-primary); box-shadow: var(--hark-shadow); cursor: pointer; font-size: 20px; transition: transform var(--dur-quick) ease, opacity var(--dur-quick) ease; }
+      .x-arrow:hover { transform: scale(1.08); }
+      .x-arrow[disabled] { opacity: 0; pointer-events: none; }
+      .x-arrow--prev { left: 10px; }
+      .x-arrow--next { right: 10px; }
+      .x-dots { position: absolute; left: 0; right: 0; bottom: 6px; display: flex; justify-content: center; z-index: 2; }
+      .x-dots button { width: var(--tap); height: var(--tap); padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+      .x-dots button::before { content: ""; width: 8px; height: 8px; border-radius: var(--r-pill); background: #1d1d1f55; box-shadow: 0 0 0 1px #f5f5f7aa; transition: width 0.3s var(--x-ease), background 0.3s ease; }
+      .x-dots button[aria-current="true"]::before { width: 20px; background: var(--x-accent); }
+      .x-count { position: absolute; top: 10px; right: 10px; z-index: 2; padding: 4px 10px; border-radius: var(--r-pill); background: var(--hero-glass); color: var(--hero-text); font: var(--type-tag); }
+
+      /* Skills */
+      .x-skill { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+      .x-skill li { display: grid; grid-template-columns: 1fr auto; gap: 6px; padding: 0 !important; border: 0 !important; }
+      .x-skill span:last-of-type { font: var(--type-tag); color: var(--text-secondary); }
+      .x-bar { grid-column: 1 / -1; height: 8px; border-radius: var(--r-pill); background: var(--stroke-primary); overflow: hidden; }
+      .x-bar i { display: block; height: 100%; width: var(--w); border-radius: inherit; background: linear-gradient(90deg, var(--x-accent), #ffb27a); transition: width 1.4s var(--x-ease); }
+      .x-js .x-skills:not(.is-in) .x-bar i { width: 0; }
+      .x-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+      .x-chips span { padding: 7px 12px; border-radius: var(--r-pill); background: var(--fill-primary-on); border: 1px solid var(--stroke-secondary); font: var(--type-label); transition: border-color var(--dur-quick) ease, transform var(--dur-quick) ease; }
+      .x-chips span:hover { border-color: var(--x-accent); transform: translateY(-2px); }
+      .x-lift > div { transition: transform 0.35s var(--x-ease), box-shadow 0.35s var(--x-ease); }
+      .x-lift > div:hover { transform: translateY(-6px); box-shadow: 0 18px 40px #1d1d1f22; }
+
+      /* Contact */
+      .x-contact { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
+      .x-clist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+      .x-clist a { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 12px 16px; border-radius: var(--r-m); background: var(--fill-tertiary); color: var(--text-primary); text-decoration: none; border: 1px solid transparent; transition: transform var(--dur-quick) ease, border-color var(--dur-quick) ease; }
+      .x-clist a:hover { transform: translateX(4px); border-color: var(--x-accent); }
+      .x-clist .x-ico { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--x-accent-wash); color: var(--x-accent-text); }
+      .x-clist .x-ico svg { width: 20px; height: 20px; }
+      .x-clist b { display: block; font: var(--type-tag); color: var(--text-secondary); font-weight: var(--weight-medium); }
+      .x-clist span:nth-child(2) { font: var(--type-body-strong); overflow-wrap: anywhere; }
+      .x-clist a::after { content: "\2197"; color: var(--text-secondary); }
+      .x-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .x-photos figure { margin: 0; border-radius: var(--r-l); overflow: hidden; background: var(--fill-tertiary); }
+      .x-photos img { width: 100%; height: 100%; object-fit: cover; display: block; aspect-ratio: 2 / 3; transition: transform 0.6s var(--x-ease); }
+      .x-photos figure:hover img { transform: scale(1.05); }
+      .x-photos figure:nth-child(2) { margin-top: 32px; }
+      @media (max-width: 760px) { .x-contact { grid-template-columns: 1fr; } }
+
+      /* Floating WhatsApp */
+      .x-wa { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 30; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: 0 10px 30px #1d1d1f40; transition: transform var(--dur-quick) ease; }
+      .x-wa:hover { transform: scale(1.08); }
+      .x-wa svg { width: 30px; height: 30px; }
+      .x-wa::before { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 0 #25d36699; animation: x-pulse 2.4s ease-out infinite; }
+      @keyframes x-pulse { to { box-shadow: 0 0 0 18px #25d36600; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+        .x-hero .hero__img { transform: none !important; }
+        .x-js .x-reveal { opacity: 1; transform: none; }
+        .x-js .x-skills:not(.is-in) .x-bar i { width: var(--w); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero x-hero" aria-label="Presentación">
+          <img class="hero__img" src="hero.jpg" alt="Bautista Fritz, Community Manager y Editor Multimedial" fetchpriority="high" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Disponible para trabajo remoto</p>
+            <h1>Bautista Fritz</h1>
+            <p class="x-rotate" aria-live="off"><span class="x-rotate__text" data-words="Community Manager|Editor de video|Creador de contenido">Community Manager · Editor de video · Creador de contenido</span><span class="x-caret" aria-hidden="true"></span></p>
+            <p class="hero__sub">Estrategia digital, creación de contenido visual y gestión de redes orientada a resultados.</p>
+            <p class="hero__meta">Community Manager &amp; Editor Multimedial · La Rioja, Argentina · Disponible para trabajo remoto</p>
+            <div class="x-cta">
+              <a class="x-btn x-btn--main" href="mailto:bautyfritz11@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Escribime</a>
+              <a class="x-btn x-btn--ghost" href="https://wa.me/5493804652229" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>WhatsApp</a>
+            </div>
+          </div>
+          <span class="x-scroll" aria-hidden="true"></span>
+        </section>
+
+        <section class="stats x-stats x-reveal" aria-label="En números">
+          <div class="stat"><span class="stat__fig">+<span data-count="3">3</span></span><span class="stat__label">años creando contenido</span></div>
+          <div class="stat"><span class="stat__fig"><span data-count="2">2</span></span><span class="stat__label">marcas gestionadas hoy</span></div>
+          <div class="stat"><span class="stat__fig"><span data-count="5">5</span></span><span class="stat__label">años en atención al cliente</span></div>
+        </section>
+
+        <section class="section" id="sobre-mi" data-nav="Sobre mí">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Sobre mí</p>
+            <h2 class="x-title">Diseño, estrategia y detalle.</h2>
+          </div>
+          <div class="x-about">
+            <figure class="x-portrait x-reveal">
+              <img src="bauty-retrato.jpg" alt="Retrato de Bautista Fritz" loading="lazy" width="900" height="1200" />
+            </figure>
+            <div class="x-reveal">
+              <div class="prose">
+                <p>Diseñador multimedial con experiencia en la creación de contenido visual y la gestión de redes sociales.</p>
+                <p>Me especializo en el uso de herramientas de IA para optimizar estrategias digitales, desde copywriting hasta automatización de publicaciones. Creativo, proactivo y con fuerte orientación al detalle.</p>
+              </div>
+              <ul class="x-facts" aria-label="Datos rápidos">
+                <li>Disponibilidad inmediata</li>
+                <li>Remoto o presencial en La Rioja</li>
+                <li>Inglés intermedio</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="experiencia" data-nav="Experiencia">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Experiencia</p>
+            <h2 class="x-title">Redes, marcas y clientes reales.</h2>
+            <p class="head__sub">Tocá cada puesto para ver el detalle.</p>
+          </div>
+          <ol class="x-exp x-reveal">
+            <li class="is-open">
+              <button class="x-exp__btn" type="button" aria-expanded="true" aria-controls="exp-1">
+                <span class="x-exp__role">Community Manager</span>
+                <span class="x-exp__org">GVA Motors Group</span>
+                <span class="x-exp__when">2026</span>
+              </button>
+              <div class="x-exp__panel" id="exp-1"><div><ul>
+                <li>Gestión de redes y estrategias digitales para el sector automotriz.</li>
+                <li>Contenido visual y copywriting enfocado en conversión.</li>
+              </ul></div></div>
+            </li>
+            <li>
+              <button class="x-exp__btn" type="button" aria-expanded="false" aria-controls="exp-2">
+                <span class="x-exp__role">Community Manager</span>
+                <span class="x-exp__org">@sammycenterspaimport &amp; @Granitosfuxion.jujuy</span>
+                <span class="x-exp__when">2024 – actualidad</span>
+              </button>
+              <div class="x-exp__panel" id="exp-2"><div><ul>
+                <li>Planificación de contenido y copywriting.</li>
+                <li>Automatización de posteos.</li>
+                <li>Atención a la comunidad por DM.</li>
+                <li>Análisis de métricas y reportes.</li>
+              </ul></div></div>
+            </li>
+            <li>
+              <button class="x-exp__btn" type="button" aria-expanded="false" aria-controls="exp-3">
+                <span class="x-exp__role">Atención al cliente &amp; Logística</span>
+                <span class="x-exp__org">PedidosYa</span>
+                <span class="x-exp__when">2022 – 2025</span>
+              </button>
+              <div class="x-exp__panel" id="exp-3"><div><ul>
+                <li>Resolución de reclamos.</li>
+                <li>Comunicación efectiva.</li>
+                <li>Gestión bajo presión.</li>
+              </ul></div></div>
+            </li>
+            <li>
+              <button class="x-exp__btn" type="button" aria-expanded="false" aria-controls="exp-4">
+                <span class="x-exp__role">Editor &amp; Fotógrafo Freelance</span>
+                <span class="x-exp__org">Independiente</span>
+                <span class="x-exp__when">2021 – 2024</span>
+              </button>
+              <div class="x-exp__panel" id="exp-4"><div><ul>
+                <li>Producción y edición de fotografía y audiovisual para eventos, productos y marcas.</li>
+              </ul></div></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="proyectos" data-nav="Proyectos">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Proyectos</p>
+            <h2 class="x-title">Casos de estrategia y marca.</h2>
+          </div>
+          <div class="x-grid">
+            <article class="x-card x-tilt x-reveal">
+              <figure class="x-card__media"><img src="estrategia-campana.jpg" alt="Infografía «3 errores que matan tu alcance orgánico» y anuncio de HIFU para Perfumaria Sammy" loading="lazy" width="768" height="682" /></figure>
+              <div class="x-card__body">
+                <p class="x-card__tag">Estrategia · Contenido</p>
+                <h3>Estrategia de campaña y contenido educativo</h3>
+                <p><strong>Caso 1:</strong> infografía «3 errores que matan tu alcance orgánico», contenido de valor que genera autoridad y engagement.</p>
+                <p><strong>Caso 2:</strong> anuncio de HIFU para Perfumaria Sammy, campaña visual para un nicho de estética de lujo.</p>
+              </div>
+            </article>
+            <article class="x-card x-tilt x-reveal">
+              <figure class="x-card__media"><img src="identidad-marca.jpg" alt="Identidad de CHIPACU, logotipo de Dale Kids y escudo de Doble Nueve" loading="lazy" width="768" height="683" /></figure>
+              <div class="x-card__body">
+                <p class="x-card__tag">Branding</p>
+                <h3>Branding e identidad de marca aplicada</h3>
+                <p>Identidad de CHIPACU aplicada a una pieza de ventas «Stock disponible».</p>
+                <p>Logotipos para Dale Kids y el escudo deportivo de Doble Nueve.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="publicaciones" data-nav="Instagram">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Últimas publicaciones · @bautistafritz.cm</p>
+            <h2 class="x-title">Lo último en Instagram.</h2>
+            <p class="head__sub">De la más nueva a la más vieja.</p>
+          </div>
+          <div class="x-grid x-grid--3">
+            <article class="x-card x-reveal">
+              <div class="x-carousel" data-carousel>
+                <div class="x-track" tabindex="0" aria-label="Carrusel de 5 placas, deslizá para ver más">
+                  <img src="post-cm-1.jpg" alt="Placa 1: ¿Tu negocio está en redes sociales, pero no está creciendo?" width="1080" height="1350" loading="lazy" />
+                  <img src="post-cm-2.jpg" alt="Placa 2 del carrusel" width="1080" height="1350" loading="lazy" />
+                  <img src="post-cm-3.jpg" alt="Placa 3 del carrusel" width="1080" height="1350" loading="lazy" />
+                  <img src="post-cm-4.jpg" alt="Placa 4 del carrusel" width="1080" height="1350" loading="lazy" />
+                  <img src="post-cm-5.jpg" alt="Placa 5 del carrusel" width="1080" height="1350" loading="lazy" />
+                </div>
+                <span class="x-count" aria-hidden="true">1 / 5</span>
+                <button class="x-arrow x-arrow--prev" type="button" aria-label="Placa anterior">‹</button>
+                <button class="x-arrow x-arrow--next" type="button" aria-label="Placa siguiente">›</button>
+                <div class="x-dots" role="group" aria-label="Elegir placa"></div>
+              </div>
+              <div class="x-card__body">
+                <p class="x-card__tag">Carrusel · 5 placas</p>
+                <h3>¿Tu negocio está en redes sociales, pero no está creciendo?</h3>
+                <div class="x-card__foot"><a class="x-insta" href="https://www.instagram.com/p/Dgc6p3lJRj4/" target="_blank" rel="noopener">Ver en Instagram ↗</a></div>
+              </div>
+            </article>
+            <article class="x-card x-reveal">
+              <div class="x-video">
+                <video src="reel-tu-negocio-publica.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Reel: ¿Tu negocio publica…?"></video>
+                <button class="x-mute" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span class="x-off">Activar sonido</span><span class="x-on">Silenciar</span></button>
+              </div>
+              <div class="x-card__body">
+                <p class="x-card__tag">Reel · 16 s</p>
+                <h3>¿Tu negocio publica…?</h3>
+                <div class="x-card__foot"><a class="x-insta" href="https://www.instagram.com/reel/DhJDemXvFS8/" target="_blank" rel="noopener">Ver en Instagram ↗</a></div>
+              </div>
+            </article>
+            <article class="x-card x-reveal">
+              <div class="x-video">
+                <video src="reel-perdiendo.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Reel: ¿Estás perdiendo… mientras estás ocupado?"></video>
+                <button class="x-mute" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span class="x-off">Activar sonido</span><span class="x-on">Silenciar</span></button>
+              </div>
+              <div class="x-card__body">
+                <p class="x-card__tag">Reel · 1 min 37 s</p>
+                <h3>¿Estás perdiendo… mientras estás ocupado?</h3>
+                <div class="x-card__foot"><a class="x-insta" href="https://www.instagram.com/reel/DgvMHL_P8mk/" target="_blank" rel="noopener">Ver en Instagram ↗</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="x-cta x-reveal">
+            <a class="x-btn x-btn--line" href="https://www.instagram.com/bautistafritz.cm/" target="_blank" rel="noopener">Ver más en Instagram ↗</a>
+          </div>
+        </section>
+
+        <section class="section" id="videos" data-nav="Videos">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Videos y contenido</p>
+            <h2 class="x-title">Reels que edité para marcas.</h2>
+            <p class="head__sub">Reels y piezas de video que edité para marcas de estética y perfumería.</p>
+          </div>
+          <div class="x-grid x-grid--3">
+            <article class="x-card x-reveal">
+              <div class="x-video">
+                <video src="video-1.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Depilación definitiva: anuncio de turnos"></video>
+                <button class="x-mute" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span class="x-off">Activar sonido</span><span class="x-on">Silenciar</span></button>
+              </div>
+              <div class="x-card__body">
+                <p class="x-card__tag">Estética · Promo</p>
+                <h3>Depilación definitiva: anuncio de turnos</h3>
+                <p>Reel promocional para un centro de estética, con fechas de sesión y llamado a reservar turno.</p>
+              </div>
+            </article>
+            <article class="x-card x-reveal">
+              <div class="x-video">
+                <video src="video-2.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Valentino: video de producto"></video>
+                <button class="x-mute" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span class="x-off">Activar sonido</span><span class="x-on">Silenciar</span></button>
+              </div>
+              <div class="x-card__body">
+                <p class="x-card__tag">Perfumería · Producto</p>
+                <h3>Valentino: video de producto</h3>
+                <p>Pieza visual de perfume de lujo, estética oscura y elegante.</p>
+              </div>
+            </article>
+            <article class="x-card x-reveal">
+              <div class="x-video">
+                <video src="video-3.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Te acabás de depilar: reel de contenido"></video>
+                <button class="x-mute" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span class="x-off">Activar sonido</span><span class="x-on">Silenciar</span></button>
+              </div>
+              <div class="x-card__body">
+                <p class="x-card__tag">Perfumería · Engagement</p>
+                <h3>Te acabás de depilar…: reel de contenido</h3>
+                <p>Reel para @sammyperfumeria_ con texto en pantalla y enfoque en engagement.</p>
+              </div>
+            </article>
+          </div>
+          <div class="x-cta x-reveal">
+            <a class="x-btn x-btn--line" href="https://www.instagram.com/bautistafritz.cm/" target="_blank" rel="noopener">@bautistafritz.cm · perfil profesional ↗</a>
+            <a class="x-btn x-btn--line" href="https://www.instagram.com/asinomas.123/" target="_blank" rel="noopener">@asinomas.123 · videos ↗</a>
+          </div>
+        </section>
+
+        <section class="section" id="habilidades" data-nav="Habilidades">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Habilidades y herramientas</p>
+            <h2 class="x-title">Estrategia, creación y herramientas.</h2>
+          </div>
+          <div class="cards x-lift x-skills x-reveal">
+            <div>
+              <h3>Estrategia &amp; redes</h3>
+              <div class="x-chips">
+                <span>Community management</span><span>Copywriting digital</span><span>Automatización de publicaciones</span><span>Atención al cliente</span><span>Análisis de métricas</span>
+              </div>
+            </div>
+            <div>
+              <h3>Creación &amp; edición</h3>
+              <div class="x-chips"><span>Fotografía</span><span>Video</span></div>
+              <ul class="x-skill" style="margin-top:16px">
+                <li><span>CapCut</span><span>Avanzado</span><span class="x-bar"><i style="--w:90%"></i></span></li>
+                <li><span>Canva</span><span>Avanzado</span><span class="x-bar"><i style="--w:90%"></i></span></li>
+                <li><span>Photoshop</span><span>Intermedio</span><span class="x-bar"><i style="--w:60%"></i></span></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Otras</h3>
+              <div class="x-chips"><span>IA para contenido</span></div>
+              <ul class="x-skill" style="margin-top:16px">
+                <li><span>PowerPoint y Word</span><span>Avanzado</span><span class="x-bar"><i style="--w:90%"></i></span></li>
+                <li><span>HTML</span><span>Básico</span><span class="x-bar"><i style="--w:30%"></i></span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="formacion" data-nav="Formación">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Formación</p>
+            <h2 class="x-title">Estudios y certificaciones.</h2>
+          </div>
+          <ol class="timeline x-reveal">
+            <li>
+              <p class="timeline__when">Universitaria</p>
+              <div class="timeline__what"><strong>Licenciatura en Diseño y Producción Multimedial</strong></div>
+            </li>
+            <li>
+              <p class="timeline__when">Septiembre 2026</p>
+              <div class="timeline__what"><strong>Storytelling en el Marketing Digital</strong><br />Santander Open Academy / University of Chicago</div>
+              <p><span class="chip">Certificación</span></p>
+            </li>
+            <li class="is-current">
+              <p class="timeline__when">2026</p>
+              <div class="timeline__what"><strong>Curso de Community Manager</strong><br />Escuela de Oficios</div>
+              <p><span class="chip chip--solid">En curso</span></p>
+            </li>
+            <li>
+              <p class="timeline__when">Curso</p>
+              <div class="timeline__what"><strong>Curso de Producción Audiovisual</strong></div>
+            </li>
+            <li>
+              <p class="timeline__when">Secundario</p>
+              <div class="timeline__what"><strong>Secundario completo</strong><br />Orientación Administración</div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="contacto" data-nav="Contacto">
+          <div class="head x-reveal">
+            <p class="head__eyebrow x-kicker">Contacto</p>
+            <h2 class="x-title">¿Trabajamos juntos?</h2>
+            <p class="head__sub">Disponibilidad inmediata, remoto o presencial en La Rioja.</p>
+          </div>
+          <div class="x-contact">
+            <ul class="x-clist x-reveal">
+              <li><a href="mailto:bautyfritz11@gmail.com"><span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><b>Email</b>bautyfritz11@gmail.com</span></a></li>
+              <li><a href="https://wa.me/5493804652229" target="_blank" rel="noopener"><span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg></span><span><b>WhatsApp</b>+54 9 380 465-2229</span></a></li>
+              <li><a href="https://www.instagram.com/bautistafritz.cm/" target="_blank" rel="noopener"><span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><b>Instagram</b>@bautistafritz.cm</span></a></li>
+              <li><a href="https://www.linkedin.com/in/bauty-fritz-37150b258/" target="_blank" rel="noopener"><span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span><span><b>LinkedIn</b>Bauty Fritz</span></a></li>
+              <li><a href="https://canva.link/4a7l76l3jwiv460" target="_blank" rel="noopener"><span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span><b>Portfolio en Canva</b>Ver portfolio completo</span></a></li>
+            </ul>
+            <div class="x-photos x-reveal">
+              <figure><img src="bauty-cafe.jpg" alt="Bautista Fritz en un café" loading="lazy" width="720" height="960" /></figure>
+              <figure><img src="bauty-lago.jpg" alt="Bautista Fritz junto a un lago" loading="lazy" width="457" height="686" /></figure>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>© 2026 Bautista Fritz · La Rioja, Argentina</p>
+        <nav aria-label="Volver a las secciones" data-auto></nav>
+      </footer>
+    </div>
+    <a class="x-wa" href="https://wa.me/5493804652229" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2 0 12 0 5.5 0 .1 5.4.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.4 11.9-11.9 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
+    </a>
+    <script src="hark.js"></script>
+    <script>
+      (function () {
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var hasIO = "IntersectionObserver" in window;
+        if (!reduce && hasIO) document.documentElement.classList.add("x-js");
+
+        /* Scroll reveal, counters, skill bars */
+        function count(el) {
+          var end = +el.getAttribute("data-count"), t0 = null;
+          if (reduce) { el.textContent = end; return; }
+          el.textContent = "0";
+          function step(t) {
+            if (!t0) t0 = t;
+            var p = Math.min((t - t0) / 1400, 1);
+            el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+            if (p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        }
+        if (hasIO) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              e.target.classList.add("is-in");
+              e.target.querySelectorAll("[data-count]").forEach(count);
+              io.unobserve(e.target);
+              var t = e.target;
+              setTimeout(function () { t.classList.remove("x-reveal"); t.style.transitionDelay = ""; }, 1200);
+            });
+          }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+          document.querySelectorAll(".x-reveal").forEach(function (el, i) {
+            var sib = el.parentElement.querySelectorAll(":scope > .x-reveal");
+            var idx = Array.prototype.indexOf.call(sib, el);
+            if (!reduce) el.style.transitionDelay = Math.min(idx, 3) * 90 + "ms";
+            io.observe(el);
+          });
+        }
+
+        /* Hero: parallax zoom and rotating typed line */
+        var hero = document.querySelector(".x-hero"), himg = hero && hero.querySelector(".hero__img");
+        if (himg && !reduce) {
+          var ticking = false;
+          himg.addEventListener("animationend", function () { himg.style.animation = "none"; onScroll(); });
+          function onScroll() {
+            if (ticking) return;
+            ticking = true;
+            requestAnimationFrame(function () {
+              var y = Math.min(window.scrollY, hero.offsetHeight);
+              himg.style.transform = "translateY(" + y * 0.25 + "px) scale(" + (1.12 + y * 0.0002) + ")";
+              ticking = false;
+            });
+          }
+          window.addEventListener("scroll", onScroll, { passive: true });
+        }
+        var rot = document.querySelector(".x-rotate__text");
+        if (rot && !reduce) {
+          var words = rot.getAttribute("data-words").split("|"), wi = 0, ci = 0, del = false;
+          rot.parentElement.setAttribute("aria-label", words.join(" · "));
+          rot.setAttribute("aria-hidden", "true");
+          rot.textContent = "";
+          (function type() {
+            var w = words[wi];
+            ci += del ? -1 : 1;
+            rot.textContent = w.slice(0, ci);
+            var wait = del ? 35 : 70;
+            if (!del && ci === w.length) { del = true; wait = 1800; }
+            else if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; wait = 300; }
+            setTimeout(type, wait);
+          })();
+        }
+
+        /* Experience accordion + rail progress */
+        var exp = document.querySelector(".x-exp");
+        if (exp) {
+          exp.querySelectorAll(".x-exp__btn").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var li = b.parentElement, open = !li.classList.contains("is-open");
+              exp.querySelectorAll(":scope > li").forEach(function (o) {
+                o.classList.remove("is-open");
+                o.querySelector(".x-exp__btn").setAttribute("aria-expanded", "false");
+              });
+              if (open) { li.classList.add("is-open"); b.setAttribute("aria-expanded", "true"); }
+            });
+          });
+          function rail() {
+            var r = exp.getBoundingClientRect(), vh = window.innerHeight;
+            var p = (vh * 0.7 - r.top) / r.height;
+            exp.style.setProperty("--p", Math.max(0, Math.min(1, p)).toFixed(3));
+          }
+          if (reduce) exp.style.setProperty("--p", 1);
+          else { window.addEventListener("scroll", rail, { passive: true }); rail(); }
+        }
+
+        /* Card tilt on fine pointers */
+        if (!reduce && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+          document.querySelectorAll(".x-tilt").forEach(function (c) {
+            c.addEventListener("pointermove", function (e) {
+              var r = c.getBoundingClientRect();
+              var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+              c.style.transform = "perspective(900px) translateY(-6px) rotateX(" + (-y * 6).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg)";
+            });
+            c.addEventListener("pointerleave", function () { c.style.transform = ""; });
+          });
+        }
+
+        /* Carousel */
+        document.querySelectorAll("[data-carousel]").forEach(function (car) {
+          var track = car.querySelector(".x-track"), slides = track.children, n = slides.length;
+          var dots = car.querySelector(".x-dots"), prev = car.querySelector(".x-arrow--prev"), next = car.querySelector(".x-arrow--next"), counter = car.querySelector(".x-count");
+          for (var i = 0; i < n; i++) {
+            var d = document.createElement("button");
+            d.type = "button";
+            d.setAttribute("aria-label", "Placa " + (i + 1));
+            d.addEventListener("click", go.bind(null, i));
+            dots.appendChild(d);
+          }
+          function cur() { return Math.round(track.scrollLeft / track.clientWidth); }
+          function go(i) {
+            i = Math.max(0, Math.min(n - 1, i));
+            track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? "auto" : "smooth" });
+            sync(i);
+          }
+          function sync(force) {
+            var c = typeof force === "number" ? force : Math.max(0, Math.min(n - 1, cur()));
+            Array.prototype.forEach.call(dots.children, function (d, i) { d.setAttribute("aria-current", i === c ? "true" : "false"); });
+            prev.disabled = c === 0; next.disabled = c === n - 1;
+            counter.textContent = c + 1 + " / " + n;
+          }
+          prev.addEventListener("click", function () { go(cur() - 1); });
+          next.addEventListener("click", function () { go(cur() + 1); });
+          track.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight") { e.preventDefault(); go(cur() + 1); }
+            if (e.key === "ArrowLeft") { e.preventDefault(); go(cur() - 1); }
+          });
+          var st;
+          track.addEventListener("scroll", function () { clearTimeout(st); st = setTimeout(sync, 60); }, { passive: true });
+          sync();
+        });
+
+        /* Videos: play when visible, pause off-screen, mute toggle */
+        var vids = document.querySelectorAll(".x-video video");
+        vids.forEach(function (v) {
+          v.muted = true;
+          if (reduce) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; }
+          var btn = v.parentElement.querySelector(".x-mute");
+          btn.setAttribute("aria-label", "Activar sonido");
+          btn.addEventListener("click", function () {
+            var on = v.muted;
+            vids.forEach(function (o) {
+              o.muted = true;
+              var ob = o.parentElement.querySelector(".x-mute");
+              ob.setAttribute("aria-pressed", "false"); ob.setAttribute("aria-label", "Activar sonido");
+            });
+            if (on) {
+              v.muted = false;
+              btn.setAttribute("aria-pressed", "true"); btn.setAttribute("aria-label", "Silenciar");
+              var p = v.play(); if (p && p.catch) p.catch(function () {});
+            }
+          });
+          v.addEventListener("volumechange", function () {
+            btn.setAttribute("aria-pressed", v.muted ? "false" : "true");
+          });
+        });
+        if (hasIO && !reduce) {
+          var vio = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              var v = e.target;
+              if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+              else v.pause();
+            });
+          }, { threshold: 0.35 });
+          vids.forEach(function (v) { vio.observe(v); });
+        }
+      })();
+    </script>
+  </body>
+</html>
